@@ -6,8 +6,10 @@ spring:
     name: spring-webflux-nosql
   data:
     mongodb:
-      database: DATABASE_MONGODB
-      uri: URL_MONDODB_ATALAS
+      uri: mongodb+srv://marioryvaleriano_db_user:mariory050208@cluster0.5tclqt1.mongodb.net/customers?retryWrites=true&w=majority
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
 
 springdoc:
   api-docs:
